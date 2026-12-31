@@ -57,6 +57,45 @@ html, body {
 }
 
 </style>
+#mobileControls {
+  position: fixed;
+  left: 20px;
+  bottom: 65px;
+  z-index: 10;
+  display: grid;
+  grid-template-columns: 55px 55px 55px;
+  grid-template-rows: 55px 55px;
+  gap: 5px;
+}
+#mobileControls button {
+  border: 2px solid white;
+  border-radius: 14px;
+  background: rgba(40,80,45,0.75);
+  color: white;
+  font-size: 25px;
+  font-weight: bold;
+  touch-action: none;
+}
+#mobileControls button:active {
+  background: #e5a43b;
+}
+#mobileControls .up {
+  grid-column: 2;
+  grid-row: 1;
+}
+#mobileControls .left {
+  grid-column: 1;
+  grid-row: 2;
+}
+#mobileControls .down {
+  grid-column: 2;
+  grid-row: 2;
+}
+#mobileControls .right {
+  grid-column: 3;
+  grid-row: 2;
+}
+
 
 </head>
 
